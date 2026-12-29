@@ -4,6 +4,7 @@ int main()
 {
     int choice;
     cout<<"ENTER YOUR CHOICE (1 to 4)"<<endl;
+    cin>>choice;
     try
     {
     if(choice ==1)
